@@ -1,5 +1,5 @@
 ```math
-\colorbox{#07080A}{$\color{#E5C158}{\;\begin{array}{c}\textit{It from bit.}\\\text{— John Archibald Wheeler (1989/1990)}\end{array}\;}$}
+It from bit. — John Archibald Wheeler (1989/1990)
 ```
 
 # On the Unity of Space, Logic, and the Horizons of Proof
