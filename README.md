@@ -1,4 +1,4 @@
-```math
+```
 It from bit. — John Archibald Wheeler (1989/1990)
 ```
 
